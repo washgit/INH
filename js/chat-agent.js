@@ -193,16 +193,15 @@ class InnerHealthAIAssistant {
     if (matchedProduct) {
       const p = matchedProduct;
       return {
-        text: `🌿 **${p.name}** — Code: **${p.code}**\n\n` +
-          `• **Specification:** ${p.spec}\n` +
-          `• **Retail Price:** **R ${p.price.toLocaleString()}** (ZAR, incl. VAT)\n` +
-          `• **Category:** ${p.categoryName}\n\n` +
-          `**Product Overview:**\n${p.description}\n\n` +
-          `✅ **Key Health Benefits:**\n${p.benefits.map(b => `  • ${b}`).join('\n')}\n\n` +
-          `📋 **Suggested Usage:** ${p.dosage}`,
+        product: p,
+        text: `🌿 **${p.name}** (${p.code})\n\n` +
+          `**Price:** R ${p.price.toLocaleString()} • **Pack:** ${p.spec}\n\n` +
+          `${p.description}\n\n` +
+          `**Benefits:**\n${p.benefits.map(b => `• ${b}`).join('\n')}\n\n` +
+          `**Dosage:** ${p.dosage}`,
         actions: [
           { label: `🛒 Add ${p.code} to Bag`, action: 'add_to_cart', productCode: p.code },
-          { label: `💬 Order via WhatsApp (R ${p.price.toLocaleString()})`, url: `https://wa.me/${SHOP_INFO.whatsappNumber}?text=Hi%2C%20I%20would%20like%20to%20order%20${encodeURIComponent(p.name)}%20(${p.code})%20at%20R${p.price}.%20Please%20confirm%20payment%20details.` }
+          { label: `💬 WhatsApp Order (R ${p.price.toLocaleString()})`, url: `https://wa.me/${SHOP_INFO.whatsappNumber}?text=${encodeURIComponent(`Hi, I would like to order ${p.name} (${p.code}) for R${p.price}.\nProduct Photo: ${new URL(p.image || 'assets/logo.jpg', window.location.href).href}`)}` }
         ],
         suggestions: [`Tell me more about ${p.name.split(' ')[0]}`, 'Browse similar products', 'How do I order?', 'Book a health scan']
       };

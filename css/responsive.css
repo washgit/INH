@@ -234,3 +234,116 @@ html, body {
     font-size: 0.84rem;
   }
 }
+
+/* Prevent closed mobile drawer from peeking on the left edge */
+.mobile-nav-drawer:not(.open) {
+  transform: translateX(-110%) !important;
+  visibility: hidden !important;
+}
+
+/* Mobile Header, Hamburger & Zero Horizontal Overflow (<= 768px) */
+@media (max-width: 768px) {
+  .top-bar,
+  .top-bar-inner,
+  .top-bar-left {
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+  }
+  .container,
+  .hero-grid,
+  .hero-text-col,
+  .hero-card,
+  .booking-card,
+  .catalog-controls,
+  .catalog-search-wrap {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .navbar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 0.5rem !important;
+  }
+
+  .brand-logo-wrap {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+
+  .brand-title {
+    font-size: 0.92rem !important;
+    line-height: 1.15 !important;
+    white-space: normal !important;
+  }
+
+  .brand-tagline {
+    font-size: 0.68rem !important;
+  }
+
+  .header-search-box,
+  .btn-header-wa {
+    display: none !important;
+  }
+
+  .nav-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.45rem !important;
+    flex-shrink: 0 !important;
+  }
+
+  .mobile-menu-toggle {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 5px !important;
+    width: 42px !important;
+    height: 42px !important;
+    background: rgba(255, 255, 255, 0.14) !important;
+    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    padding: 0 !important;
+  }
+
+  .mobile-menu-toggle span {
+    display: block !important;
+    width: 20px !important;
+    height: 2.5px !important;
+    background: #FFFFFF !important;
+    border-radius: 2px !important;
+  }
+
+  .category-subnav-bar {
+    display: none !important;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  .hero-badge-wrap {
+    max-width: 100% !important;
+    font-size: 0.72rem !important;
+    white-space: normal !important;
+  }
+
+  .hero-cta-group {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .hero-cta-group a,
+  .hero-cta-group button {
+    width: 100% !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+  }
+}
