@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Inner Health Consultation Hub | Natural Herbal Remedies & Wellness Shop Pretoria</title>
+  <meta name="description" content="Inner Health Consultation Hub in Pretoria, South Africa. Shop 72 certified Green World herbal supplements, functional teas, detox pads, personal care (toothpastes, anion sanitary pads, soaps), and holistic health consultation. Office 420 Esselen Towers. Health scanning strictly by appointment.">
+  <meta name="keywords" content="Inner Health Consultation Hub, Green World products, herbal supplements South Africa, Pretoria natural health shop, Cordyceps, Ganoderma, Detoxin Pad, Pro-Slim Tea, Ashwagandha Coffee, sanitary pads, herbal toothpaste, health scan Pretoria, Wellness Warehouse South Africa">
+  <meta name="author" content="Inner Health Consultation Hub">
+  <meta name="theme-color" content="#072835">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Inner Health Consultation Hub | Natural Solutions, Healthier Living">
+  <meta property="og:description" content="Shop 72 authentic Green World natural remedies and book your quantum health scan (R450 - strictly by appointment) in Pretoria. Nationwide courier delivery.">
+  <meta property="og:image" content="assets/logo.jpg">
+  <meta property="og:url" content="https://washnet.github.io/inner-health-hub/">
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans for Modern Health Retail Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chat.css">
+  <link rel="stylesheet" href="css/disorders-guide.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Inner Health Consultation Hub",
+    "image": "assets/logo.jpg",
+    "telephone": "+27785771853",
+    "email": "innerhealthconsult@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "202 Robert Sobukwe street, Office 420 Esselen towers",
+      "addressLocality": "Pretoria",
+      "postalCode": "0002",
+      "addressCountry": "ZA"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:30",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
+    "priceRange": "R147 - R3413"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span>📍 <strong>Pretoria Shop:</strong> Office 420 Esselen Towers, 202 Robert Sobukwe St</span>
+        <span>•</span>
+        <span>📞 <strong>Call/WhatsApp:</strong> <a href="tel:+27785771853">+27 78 577 1853</a></span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 0.75rem;">
+        <span class="top-bar-badge">BOOKING INFO</span>
+        <span>Full Body Health Scan R 450 — Strictly by Prior Appointment</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        
+        <!-- Brand Logo & Identity -->
+        <a href="#home" class="brand-logo-wrap" aria-label="Inner Health Consultation Hub Home">
+          <img src="assets/logo.jpg" alt="Inner Health Consultation Hub Logo" class="brand-logo-img">
+          <div class="brand-text-block">
+            <span class="brand-title">INNER HEALTH (Chinese Remedies)</span>
+            <span class="brand-tagline">Natural Solutions, healthier living</span>
+          </div>
+        </a>
+
+        <!-- Header Live Search Bar -->
+        <div class="header-search-box">
+          <span class="header-search-icon">🔍</span>
+          <input type="text" id="headerSearchInput" class="header-search-input" placeholder="Search supplements, teas, toothpaste, pads, soap, symptoms..." aria-label="Search remedies">
+        </div>
+
+        <!-- Right Header Actions -->
+        <div class="nav-actions">
+          <button class="btn-header-cart" id="btnHeaderCart" aria-label="View Shopping Bag">
+            <span>🛒 Bag</span>
+            <span class="cart-count-badge" id="headerCartCount">0</span>
+          </button>
+          
+          <a href="https://wa.me/27785771853?text=Hello%20Inner%20Health,%20I%20would%20like%20to%20inquire%20about%20your%20products%20and%20health%20scanning." target="_blank" class="btn-header-wa" aria-label="Chat on WhatsApp">
+            <span>💬 WhatsApp</span>
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open Navigation Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+      </nav>
+    </div>
+
+    <!-- Category Sub-Navigation Ribbon -->
+    <div class="category-subnav-bar">
+      <div class="container">
+        <ul class="category-subnav-links">
+          <li><a href="#home" class="category-subnav-link active">Home</a></li>
+          <li><a href="#bookingSection" class="category-subnav-link" style="background:#D97706 !important;color:#FFFFFF !important;border-color:#F59E0B !important;">📅 Book Scan (R450)</a></li>
+          <li><a href="#disordersGuide" id="navDisordersBtn" class="category-subnav-link nav-disorders-glow">🩺 Browse Health Conditions</a></li>
+          <li><a href="#videoShowcase" class="category-subnav-link" style="color: var(--ww-green); font-weight: 800;">📺 Ad Commercial</a></li>
+          <li><a href="#catalogSection" class="category-subnav-link" data-cat="all">All Remedies (72)</a></li>
+          <li><a href="#catalogSection" class="category-subnav-link" data-cat="supplements">Nutritional Supplements</a></li>
+          <li><a href="#catalogSection" class="category-subnav-link" data-cat="teas">Teas & Functional Drinks</a></li>
+          <li><a href="#catalogSection" class="category-subnav-link" data-cat="personal_care">Personal Care (Pads, Toothpastes & Soap)</a></li>
+          <li><a href="#catalogSection" class="category-subnav-link" data-cat="plasters">Plasters & Pads</a></li>
+          <li><a href="#catalogSection" class="category-subnav-link" data-cat="skin_care">Skin & Feminine Care</a></li>
+          <li><a href="#bookingSection" class="category-subnav-link" style="color: var(--ww-coral); font-weight: 700;">🔬 Health Scan (R450)</a></li>
+          <li><a href="#contactSection" class="category-subnav-link">Store Profile</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Slide-Out Drawer -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+  <div class="mobile-nav-drawer" id="mobileNavDrawer">
+    <div class="mobile-nav-header">
+      <div class="brand-logo-wrap">
+        <img src="assets/logo.jpg" alt="Inner Health Logo" class="brand-logo-img" style="width: 38px; height: 38px;">
+        <div class="brand-text-block">
+          <span class="brand-title" style="font-size: 1.1rem;">INNER HEALTH</span>
+          <span class="brand-tagline">Pretoria Hub</span>
+        </div>
+      </div>
+      <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+    </div>
+
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">🏡 Home</a></li>
+      <li><a href="#videoShowcase" class="mobile-nav-link">📺 Ad Commercial Showcase</a></li>
+      <li><a href="#categories" class="mobile-nav-link">🌿 Health Categories</a></li>
+      <li><a href="#remedyFinder" class="mobile-nav-link">🎯 Shop by Solution</a></li>
+      <li><a href="#catalogSection" class="mobile-nav-link">🛍️ Shop All 72 Remedies</a></li>
+      <li><a href="#bookingSection" class="mobile-nav-link">🔬 Book Health Scan (R450)</a></li>
+      <li><a href="#contactSection" class="mobile-nav-link">📍 Store Info & Hours</a></li>
+    </ul>
+
+    <div class="mobile-nav-footer">
+      <a href="https://wa.me/27785771853" target="_blank" class="btn-primary" style="width: 100%; margin-bottom: 0.75rem;">
+        <span>💬 WhatsApp Consultant</span>
+      </a>
+      <p style="font-size: 0.82rem; color: var(--ww-text-muted); text-align: center;">
+        Office 420 Esselen Towers, Pretoria
+      </p>
+    </div>
+  </div>
+
+  <!-- Trust Propositions / Value Pillars Bar -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">🌿</span>
+          <div class="trust-text-block">
+            <span class="trust-title">100% Certified Herbal</span>
+            <span class="trust-desc">Pure botanical active formulations</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🚚</span>
+          <div class="trust-text-block">
+            <span class="trust-title">Nationwide Delivery</span>
+            <span class="trust-desc">Fast door-to-door courier across SA</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🔬</span>
+          <div class="trust-text-block">
+            <span class="trust-title">Quantum Body Scan R 450</span>
+            <span class="trust-desc">30+ organ markers (strictly by appt)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Section with Background Video -->
+  <section class="hero" id="home" style="position: relative; overflow: hidden;">
+    <video autoplay muted loop playsinline preload="auto" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; pointer-events: none;" aria-hidden="true">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(7, 40, 53, 0.82) 0%, rgba(16, 68, 78, 0.72) 55%, rgba(20, 58, 48, 0.76) 100%); z-index: 1; pointer-events: none;"></div>
+    <div class="container" style="position: relative; z-index: 2;">
+      <div class="hero-grid">
+        
+        <!-- Left Hero Copy -->
+        <div class="hero-text-col">
+          <div class="hero-badge-wrap">
+            <span>PRETORIA'S PREMIER NATURAL WELLNESS &amp; REMEDY HUB</span>
+          </div>
+          
+          <h1 class="hero-heading">
+            Pure Botanical Chinese Remedies for <span class="highlight">Lasting Vitality</span> &amp; <span class="gold-highlight">Holistic Balance</span>.
+          </h1>
+          
+          <p class="hero-description">
+            Explore 72 authentic Green World herbal supplements, functional organic teas, Ashwagandha coffee, personal care (toothpastes, anion sanitary pads, olive soaps), far-infrared wellness protectors, and targeted formulas. Order online with door-to-door courier delivery nationwide, or book a comprehensive quantum resonance health scan for <strong>R 450</strong> (strictly by appointment) at our Pretoria shop.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#catalogSection" class="btn-primary">
+              <span>&#x1F6CD;&#xFE0F; Shop All 72 Remedies</span>
+            </a>
+            <a href="#videoShowcase" class="btn-secondary">
+              <span>&#x1F4FA; Watch Product Video</span>
+            </a>
+            <a href="#bookingSection" class="btn-secondary" style="border-color: var(--ww-coral); color: var(--ww-coral);">
+              <span>&#x1F5D3;&#xFE0F; Book Health Scan (R450)</span>
+            </a>
+          </div>
+
+          <div class="hero-stats-row">
+            <div class="stat-item">
+              <div class="stat-item-val">72+</div>
+              <div class="stat-item-lbl">Formulated Remedies</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item-val">6</div>
+              <div class="stat-item-lbl">Shop Divisions</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item-val">R 450</div>
+              <div class="stat-item-lbl">Full Body Scan</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-item-val">Appt Only</div>
+              <div class="stat-item-lbl">Pretoria Clinic</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Showcase Visual -->
+        <div class="hero-visual-col">
+          <div class="hero-visual-card">
+            <div class="hero-card-header">
+              <span class="hero-card-tag">Featured Best-Sellers</span>
+              <span style="font-size: 0.8rem; color: var(--ww-green); font-weight: 800;">&#10003; In Stock</span>
+            </div>
+            
+            <div class="hero-showcase-grid">
+              <div class="showcase-mini-item" onclick="openProductModal('W45B')">
+                <img src="assets/products/teas_and_functional_drinks/IMG_3566.jpg" alt="Ashwagandha Herbal Coffee" onerror="this.src='assets/logo.jpg'">
+                <div class="showcase-mini-title">Ashwagandha Coffee [W45B]</div>
+                <div class="showcase-mini-price">R 351</div>
+              </div>
+              <div class="showcase-mini-item" onclick="openProductModal('W01')">
+                <img src="assets/products/supplements_and_nutrition/IMG_3519.jpg" alt="Cordyceps Plus Capsule" onerror="this.src='assets/logo.jpg'">
+                <div class="showcase-mini-title">Cordyceps Plus [W01]</div>
+                <div class="showcase-mini-price">R 390</div>
+              </div>
+              <div class="showcase-mini-item" onclick="openProductModal('W10')">
+                <img src="assets/products/teas_and_functional_drinks/IMG_3527.jpg" alt="Pro-Slim Tea" onerror="this.src='assets/logo.jpg'">
+                <div class="showcase-mini-title">Pro-Slim Tea [W10]</div>
+                <div class="showcase-mini-price">R 234</div>
+              </div>
+              <div class="showcase-mini-item" onclick="openProductModal('W52')">
+                <img src="assets/products/topical_plasters_and_pads/IMG_3558.jpg" alt="Detoxin Foot Pad" onerror="this.src='assets/logo.jpg'">
+                <div class="showcase-mini-title">Detoxin Pad [W52]</div>
+                <div class="showcase-mini-price">R 390</div>
+              </div>
+            </div>
+
+            <div style="background: var(--ww-bg-canvas); padding: 0.9rem 1.1rem; border-radius: var(--radius-md); border: 1px solid var(--ww-border); display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap;">
+              <div style="font-size: 0.84rem; color: var(--ww-petrol); font-weight: 700;">
+                &#x1F4AC; Need help selecting a remedy?
+              </div>
+              <button class="btn-primary" style="padding: 0.45rem 1rem; font-size: 0.8rem; min-height: 38px;" onclick="document.getElementById('chatWidgetToggle').click()">
+                Chat with Assistant
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FULL-WIDTH VIDEO HERO — v1 + v2 Joined ═══ -->
+  <!-- Shop by Health Condition — Collapsible Tab -->
+  <section class="disorders-directory-section" id="disordersGuide" style="padding: 1.5rem 0;">
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:#FFFFFF;border:1px solid #E2E7EA;border-radius:14px;padding:1.1rem 1.4rem;box-shadow:0 2px 8px rgba(7,40,53,0.04);">
+        <div>
+          <h2 style="margin:0;font-size:1.2rem;font-weight:700;color:#072835;">Recommended Products for Disorders</h2>
+          <p style="margin:0.2rem 0 0;font-size:0.9rem;color:#4A606A;">Browse 45 health conditions grouped by body system to find the right remedies.</p>
+        </div>
+        <button type="button" id="toggleDisordersTab" class="btn-primary" style="padding:0.65rem 1.25rem;border-radius:999px;font-size:0.9rem;cursor:pointer;" aria-expanded="false">
+          Browse Health Conditions ▾
+        </button>
+      </div>
+      <div id="disordersTabPanel" style="display:none;margin-top:1.25rem;">
+        <div class="disorder-search-bar">
+          <input type="text" id="disorderSearchInput" class="disorder-search-input" placeholder="Search by condition or product (e.g. Insomnia, Garlic Oil, Prostate)...">
+        </div>
+        <div class="disorder-group-filters" id="disorderGroupFilters"></div>
+        <div id="disordersGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Official Product Divisions (Categories) -->
+  <section class="section-categories" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Six Specialized Divisions</span>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-subtitle">Select a category to view authentic formulations with verified bottle packaging, full ingredient panels, and official ZAR retail prices.</p>
+      </div>
+
+      <div class="category-slider">
+        
+        <div class="category-card" data-category="supplements">
+          <img src="assets/products/supplements_and_nutrition/IMG_3519.jpg" alt="Nutritional Supplements" class="category-card-img" onerror="this.src='assets/logo.jpg'">
+          <h3 class="category-card-title">Nutritional Supplements</h3>
+          <span class="category-card-count">50 Items (W01–W69)</span>
+        </div>
+
+        <div class="category-card" data-category="teas">
+          <img src="assets/products/teas_and_functional_drinks/IMG_3527.jpg" alt="Teas & Functional Drinks" class="category-card-img" onerror="this.src='assets/logo.jpg'">
+          <h3 class="category-card-title">Teas & Functional Drinks</h3>
+          <span class="category-card-count">16 Brews & Coffee</span>
+        </div>
+
+        <div class="category-card" data-category="personal_care">
+          <img src="assets/products/oral_care_and_hygiene/IMG_3549.jpg" alt="Personal Care (Pads, Toothpaste & Soap)" class="category-card-img" onerror="this.src='assets/logo.jpg'">
+          <h3 class="category-card-title">Personal Care</h3>
+          <span class="category-card-count">Pads, Toothpaste & Soap (6)</span>
+        </div>
+
+        <div class="category-card" data-category="plasters">
+          <img src="assets/products/topical_plasters_and_pads/IMG_3558.jpg" alt="Topical Plasters & Pads" class="category-card-img" onerror="this.src='assets/logo.jpg'">
+          <h3 class="category-card-title">Topical Plasters & Wear</h3>
+          <span class="category-card-count">Detox Pads & Tourmaline</span>
+        </div>
+
+        <div class="category-card" data-category="skin_care">
+          <img src="assets/products/skin_body_and_feminine_care/IMG_3534.jpg" alt="Skin & Feminine Care" class="category-card-img" onerror="this.src='assets/logo.jpg'">
+          <h3 class="category-card-title">Skin & Feminine Care</h3>
+          <span class="category-card-count">Guifeibao & Intimate Care</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Health Remedy Finder (Shop by Solution) -->
+  <section class="remedy-finder-section" id="remedyFinder">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">16 Clinical Care Packages (from INH.pdf)</span>
+        <h2 class="section-title">Shop by Solution</h2>
+        <p class="section-subtitle">Select a health solution package below to view target botanical formulations extracted directly from the official INH clinical guide.</p>
+      </div>
+
+      <div class="goal-selector-grid" id="healthGoalsGrid">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <div class="remedy-results-container" id="remedyResults" style="display: none;">
+        <!-- Injected upon goal selection -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Main E-Commerce Product Catalog -->
+  <section class="section-catalog" id="catalogSection">
+    <div class="container">
+      
+      <div class="section-header">
+        <span class="section-kicker">Master Catalog</span>
+        <h2 class="section-title">Shop All 72 Green World Remedies</h2>
+        <p class="section-subtitle">Real retail prices in ZAR, front bottle labels, full multi-image packaging views, and instant WhatsApp ordering.</p>
+      </div>
+
+      <!-- Random Product Spotlight Widget -->
+      <div id="randomProductWidget" class="random-widget-card" style="display:flex;align-items:center;gap:1.25rem;background:#FFFFFF;border:1px solid var(--ww-border,#E2E7EA);border-radius:16px;padding:1rem 1.25rem;margin-bottom:1.5rem;box-shadow:0 2px 10px rgba(7,40,53,0.04);"></div>
+
+      <!-- Search & Filter Controls -->
+      <div class="catalog-controls">
+        
+        <div class="catalog-search-wrap">
+          <span class="catalog-search-icon">🔍</span>
+          <input type="text" id="catalogSearchInput" class="catalog-search-input" placeholder="Search by name, code (e.g. W01), symptom, or benefit...">
+        </div>
+
+        <div class="catalog-filter-group">
+          <button class="filter-pill active" data-category="all">All (72)</button>
+          <button class="filter-pill" data-category="supplements">Nutritional Supplements (50)</button>
+          <button class="filter-pill" data-category="teas">Teas & Coffee (16)</button>
+          <button class="filter-pill" data-category="personal_care">Personal Care (Pads, Toothpaste & Soap) (6)</button>
+          <button class="filter-pill" data-category="plasters">Plasters & Wear (4)</button>
+          <button class="filter-pill" data-category="skin_care">Skin & Feminine (2)</button>
+        </div>
+
+        <select id="catalogSortSelect" class="catalog-sort-select" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name-asc">Name: A to Z</option>
+        </select>
+
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Rendered via JavaScript -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Clinic Booking Section (Quantum Resonance Health Scan - R450) -->
+  <section class="section-booking" id="bookingSection">
+    <div class="container">
+      <div class="booking-card">
+        
+        <div>
+          <div class="booking-notice-pill">
+            <span>⚠️ STRICTLY BY APPOINTMENT ONLY</span>
+          </div>
+
+          <h2 class="booking-heading">
+            Book a Quantum Resonance Health Scan
+          </h2>
+          
+          <p class="booking-description">
+            Health scanning is <strong>strictly conducted by prior appointment</strong> at our Pretoria shop to ensure dedicated 1-on-1 practitioner consultation, detailed organ bio-marker reporting, and customized herbal regimen formulation.
+          </p>
+
+          <!-- Price Highlight Box: R450 -->
+          <div class="scan-price-card">
+            <div class="scan-price-info">
+              <span class="scan-price-label">Comprehensive Health Scan Fee</span>
+              <span class="scan-price-desc">Includes 30+ organ analysis, 45-min consultation & personalized protocol</span>
+            </div>
+            <div class="scan-price-amount">
+              R 450
+            </div>
+          </div>
+
+          <div class="booking-details-list">
+            <div class="booking-detail-item">
+              <span class="booking-detail-icon">🏢</span>
+              <div>
+                <strong>Shop Address:</strong><br>
+                Office 420 Esselen Towers, 202 Robert Sobukwe Street, Pretoria
+              </div>
+            </div>
+            <div class="booking-detail-item">
+              <span class="booking-detail-icon">⏱️</span>
+              <div>
+                <strong>Scan Duration & Policy:</strong><br>
+                45 Minutes dedicated appointment. Walk-in scans not accommodated.
+              </div>
+            </div>
+            <div class="booking-detail-item">
+              <span class="booking-detail-icon">🔬</span>
+              <div>
+                <strong>Comprehensive Scan Report:</strong><br>
+                Covers cardiovascular, liver, kidneys, blood sugar, bone density, gastrointestinal & heavy metal markers.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital Appointment Form -->
+        <form class="booking-form-box" id="consultationBookingForm">
+          
+          <div class="form-group">
+            <label for="bookName">Full Name *</label>
+            <input type="text" id="bookName" class="form-control" placeholder="e.g. Sipho Ndlovu" required>
+          </div>
+
+          <div class="form-group">
+            <label for="bookPhone">Contact Number (WhatsApp) *</label>
+            <input type="tel" id="bookPhone" class="form-control" placeholder="e.g. +27 78 577 1853" required>
+          </div>
+
+          <div class="form-group">
+            <label for="bookService">Service Requested *</label>
+            <select id="bookService" class="form-control" required>
+              <option value="Full Body Quantum Health Scan (R450 - Strictly by Appointment - 45 Mins)">Full Body Quantum Health Scan — R 450 (Strictly Appt - 45 Mins)</option>
+              <option value="Chronic Condition Health Consultation & Herbal Regimen">Chronic Condition Consultation & Herbal Regimen</option>
+              <option value="Shop Product Collection & Dosage Planning">Shop Product Collection & Dosage Planning</option>
+              <option value="Follow-up Progress Scan & Assessment (R450)">Follow-up Progress Scan & Assessment (R450)</option>
+            </select>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;" class="booking-date-time-grid">
+            <div class="form-group">
+              <label for="bookDate">Preferred Date *</label>
+              <input type="date" id="bookDate" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="bookTime">Preferred Time Slot *</label>
+              <select id="bookTime" class="form-control" required>
+                <option value="09:00 - 09:45 AM">09:00 - 09:45 AM</option>
+                <option value="10:30 - 11:15 AM">10:30 - 11:15 AM</option>
+                <option value="12:00 - 12:45 PM">12:00 - 12:45 PM</option>
+                <option value="14:00 - 14:45 PM">14:00 - 14:45 PM</option>
+                <option value="15:30 - 16:15 PM">15:30 - 16:15 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bookNotes">Primary Health Concerns / Symptoms</label>
+            <textarea id="bookNotes" class="form-control" rows="2" placeholder="e.g. High blood pressure, sugar spikes, joint stiffness, chronic fatigue..."></textarea>
+          </div>
+
+          <div class="booking-consent-wrap">
+            <input type="checkbox" id="bookConsent" required style="margin-top: 0.25rem; cursor: pointer; accent-color: var(--ww-green);">
+            <label for="bookConsent" style="cursor: pointer;">
+              I understand that full quantum resonance body scans are <strong>R 450</strong> and <strong>strictly by prior appointment</strong> at Office 420 Esselen Towers.
+            </label>
+          </div>
+
+          <button type="submit" class="btn-booking-submit">
+            <span>🗓️ Submit & Confirm Appointment on WhatsApp (R 450)</span>
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Store Location & Profile Section -->
+  <section class="section-contact" id="contactSection">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker">Store Location & Access</span>
+        <h2 class="section-title">Shop Information & Hours</h2>
+        <p class="section-subtitle">Visit our Pretoria shop for product collections, herbal consultation, or to attend your booked scan session.</p>
+      </div>
+
+      <div class="contact-grid">
+        
+        <div class="contact-info-card">
+          <h3 style="font-size: 1.4rem; color: var(--ww-petrol); margin-bottom: 1.35rem;">Pretoria Store Profile</h3>
+          
+          <div class="contact-detail-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong style="color: var(--ww-petrol);">Physical Shop Address</strong>
+              <p style="color: var(--ww-text-sub); font-size: 0.92rem; margin-top: 0.2rem;">
+                202 Robert Sobukwe Street, Office 420 Esselen Towers,<br>
+                Pretoria 0002, Gauteng, South Africa
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong style="color: var(--ww-petrol);">Telephone & WhatsApp Orders</strong>
+              <p style="color: var(--ww-text-sub); font-size: 0.92rem; margin-top: 0.2rem;">
+                <a href="tel:+27785771853" style="color: var(--ww-green); font-weight: 800;">+27 78 577 1853</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong style="color: var(--ww-petrol);">Store Email</strong>
+              <p style="color: var(--ww-text-sub); font-size: 0.92rem; margin-top: 0.2rem;">
+                <a href="mailto:innerhealthconsult@gmail.com" style="color: var(--ww-green); font-weight: 700;">innerhealthconsult@gmail.com</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-detail-item">
+            <div class="contact-icon">⏰</div>
+            <div>
+              <strong style="color: var(--ww-petrol);">Operating Hours</strong>
+              <p style="color: var(--ww-text-sub); font-size: 0.92rem; margin-top: 0.2rem;">
+                Monday – Friday: 08:30 – 17:00<br>
+                Saturday: 09:00 – 14:00<br>
+                Sunday & Public Holidays: By Prior Appointment Only
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info-card" style="display: flex; flex-direction: column; justify-content: center; background: #FFFFFF;">
+          <div style="text-align: center; padding: 1.25rem;">
+            <div style="font-size: 3rem; margin-bottom: 0.75rem;">🇿🇦</div>
+            <h4 style="font-size: 1.35rem; color: var(--ww-petrol); margin-bottom: 0.5rem;">
+              Nationwide Door-to-Door Courier
+            </h4>
+            <p style="font-size: 0.94rem; color: var(--ww-text-sub); line-height: 1.65; margin-bottom: 1.5rem;">
+              Unable to visit our Pretoria shop in person? We dispatch daily across South Africa with door-to-door courier. Orders over R1,500 enjoy <strong>Free Courier Delivery</strong>.
+            </p>
+            <div style="display: inline-flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center;">
+              <a href="https://wa.me/27785771853?text=Hi,%20I%20would%20like%20to%20order%20products%20with%20courier%20delivery." target="_blank" class="btn-primary" style="background: #25D366;">
+                <span>💬 WhatsApp Quick Order</span>
+              </a>
+              <a href="#catalogSection" class="btn-secondary">
+                <span>Browse Products</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
+            <img src="assets/logo.jpg" alt="Logo" style="width: 42px; height: 42px; border-radius: var(--radius-sm); border: 1.5px solid var(--ww-green);">
+            <span style="font-weight: 800; color: #FFFFFF; font-size: 1.1rem; letter-spacing: 0.04em;">INNER HEALTH</span>
+          </div>
+          <p>
+            Inner Health Consultation Hub provides 72 certified botanical formulations, targeted health remedies, personal care (toothpastes, anion sanitary pads, soaps), and specialized quantum resonance scanning strictly by appointment.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Shop Divisions</h4>
+          <ul class="footer-links">
+            <li><a href="#catalogSection" onclick="document.querySelector('[data-category=supplements]').click()">Nutritional Supplements</a></li>
+            <li><a href="#catalogSection" onclick="document.querySelector('[data-category=teas]').click()">Teas & Functional Drinks</a></li>
+            <li><a href="#catalogSection" onclick="document.querySelector('[data-category=personal_care]').click()">Personal Care (Pads, Toothpastes & Soap)</a></li>
+            <li><a href="#catalogSection" onclick="document.querySelector('[data-category=plasters]').click()">Topical Plasters & Pads</a></li>
+            <li><a href="#catalogSection" onclick="document.querySelector('[data-category=skin_care]').click()">Skin & Feminine Care</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#videoShowcase">Ad Commercial Video Showcase</a></li>
+            <li><a href="#remedyFinder">Shop by Solution</a></li>
+            <li><a href="#bookingSection">Book Health Scan (R450)</a></li>
+            <li><a href="#contactSection">Shop Information & Hours</a></li>
+            <li><a href="https://wa.me/27785771853" target="_blank">Direct WhatsApp Order</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Pretoria Shop</h4>
+          <p style="font-size: 0.86rem; color: #9CA9AE; line-height: 1.6; margin-bottom: 0.65rem;">
+            Office 420 Esselen Towers<br>
+            202 Robert Sobukwe Street<br>
+            Pretoria 0002, South Africa
+          </p>
+          <p style="font-size: 0.86rem; color: #9CA9AE;">
+            Tel: +27 78 577 1853<br>
+            Email: innerhealthconsult@gmail.com
+          </p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Inner Health Consultation Hub. All rights reserved. Natural Solutions, healthier living.
+        </div>
+        <div style="font-size: 0.75rem; color: #6A7E86;">
+          *Health scans (R450) strictly by prior appointment. Natural supplements do not replace medical diagnosis.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Slide-Over Drawer -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3 class="cart-header-title">Your Consultation Bag</h3>
+        <button class="btn-close-cart" id="btnCloseCart" aria-label="Close Bag">✕</button>
+      </div>
+
+      <div class="cart-body" id="cartDrawerBody">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="cart-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal">R 0</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Nationwide Courier:</span>
+          <span id="cartDelivery">R 100</span>
+        </div>
+        <div class="cart-total-row">
+          <span>Total:</span>
+          <span id="cartTotal">R 0</span>
+        </div>
+
+        <div class="cart-actions">
+          <button class="btn-cart-wa-checkout" id="btnCartWaCheckout">
+            <span>💬 Complete Order via WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-Image Product Detail Modal (Shows Front Bottle + Gallery Thumbnails) -->
+  <div class="modal-overlay" id="productModalOverlay">
+    <div class="product-modal" id="productModalContainer">
+      <!-- Injected via JavaScript -->
+    </div>
+  </div>
+
+  <!-- Floating AI Consultation Agent Widget -->
+  <button class="chat-widget-toggle" id="chatWidgetToggle" aria-label="Open AI Health Assistant">
+    <img src="assets/logo.jpg" alt="AI Avatar" class="chat-toggle-avatar">
+    <span class="chat-toggle-text">Health Assistant AI</span>
+    <span class="chat-pulse-dot"></span>
+  </button>
+
+  <div class="chat-window" id="chatWindow" role="dialog" aria-label="Inner Health AI Consultation">
+    
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <img src="assets/logo.jpg" alt="Inner Health AI Avatar" class="chat-header-avatar">
+        <div>
+          <div class="chat-header-title">InnerHealth AI Assistant</div>
+          <div class="chat-header-status">
+            <span class="chat-status-indicator"></span>
+            <span>Trained on 72 Remedies • Online</span>
+          </div>
+        </div>
+      </div>
+      <button class="chat-close-btn" id="chatCloseBtn" aria-label="Close Chat">✕</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-bubble bot">
+        <p><strong>Welcome to Inner Health Consultation Hub!</strong> 🌿</p>
+        <p>I am your dedicated Natural Health Assistant, trained on all 72 Green World botanical remedies, personal care (toothpaste, pads, soaps), dosages, and prices.</p>
+        <p><em>Please note: Full body quantum health scanning at our Pretoria shop is <strong>R 450 (strictly by appointment)</strong>.</em></p>
+        <p>How can I assist your health and wellness today?</p>
+      </div>
+    </div>
+
+    <div class="chat-suggestions" id="chatSuggestions">
+      <button class="chat-chip" onclick="document.getElementById('chatInput').value='How much is the health scan?'; document.getElementById('btnChatSend').click();">Scan Price (R450)</button>
+      <button class="chat-chip" onclick="document.getElementById('chatInput').value='What do you recommend for high blood pressure?'; document.getElementById('btnChatSend').click();">Blood Pressure Remedies</button>
+      <button class="chat-chip" onclick="document.getElementById('chatInput').value='What products help with diabetes and blood sugar?'; document.getElementById('btnChatSend').click();">Diabetes & Blood Sugar</button>
+      <button class="chat-chip" onclick="document.getElementById('chatInput').value='What sanitary pads and toothpastes do you have?'; document.getElementById('btnChatSend').click();">Toothpastes & Anion Pads</button>
+      <button class="chat-chip" onclick="document.getElementById('chatInput').value='Where is your shop located in Pretoria?'; document.getElementById('btnChatSend').click();">Shop Address & Hours</button>
+    </div>
+
+    <div class="chat-input-bar">
+      <input type="text" id="chatInput" class="chat-input" placeholder="Ask about symptoms, products, prices..." aria-label="Chat input">
+      <button class="btn-chat-send" id="btnChatSend" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/catalog-data.js"></script>
+  <script src="js/chat-agent.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/disorders-guide.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (typeof renderDisordersByNeed === "function") {
+        renderDisordersByNeed("disordersGrid");
+      }
+      var toggleBtn = document.getElementById("toggleDisordersTab");
+      var tabPanel = document.getElementById("disordersTabPanel");
+      var navDisordersBtn = document.getElementById("navDisordersBtn");
+      if (toggleBtn && tabPanel) {
+        toggleBtn.addEventListener("click", function () {
+          var isOpen = tabPanel.style.display !== "none";
+          tabPanel.style.display = isOpen ? "none" : "block";
+          toggleBtn.setAttribute("aria-expanded", String(!isOpen));
+          toggleBtn.textContent = isOpen ? "Browse Health Conditions ▾" : "Hide Health Conditions ▴";
+        });
+        if (navDisordersBtn) {
+          navDisordersBtn.addEventListener("click", function () {
+            tabPanel.style.display = "block";
+            toggleBtn.setAttribute("aria-expanded", "true");
+            toggleBtn.textContent = "Hide Health Conditions ▴";
+          });
+        }
+      }
+      function renderRandomProductWidget() {
+        var box = document.getElementById("randomProductWidget");
+        var list = (typeof PRODUCTS !== "undefined" && PRODUCTS.length) ? PRODUCTS : (window.INH_BUNDLED_PRODUCTS || []);
+        if (!box || !list.length) return;
+        var p = list[Math.floor(Math.random() * list.length)];
+        var waNum = (typeof SHOP_INFO !== "undefined" && SHOP_INFO.whatsappNumber) ? SHOP_INFO.whatsappNumber : "27785771853";
+        var imgUrl = new URL(p.image || "assets/logo.jpg", window.location.href).href;
+        var waText = encodeURIComponent("Hi, I would like to order " + p.name + " (" + p.code + ") for R" + p.price + ".\nProduct Photo: " + imgUrl);
+        box.innerHTML =
+          '<img src="' + (p.image || "assets/logo.jpg") + '" alt="' + p.name + '" style="width:76px;height:76px;object-fit:cover;border-radius:12px;border:1px solid #E2E7EA;flex-shrink:0;" onerror="this.src=\'assets/logo.jpg\'">' +
+          '<div style="flex:1;min-width:200px;">' +
+            '<div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:#74956C;">Featured Remedy Spotlight • ' + p.code + '</div>' +
+            '<div style="font-size:1.05rem;font-weight:700;color:#072835;margin:0.15rem 0;">' + p.name + ' <span style="font-weight:600;color:#4A606A;">— R ' + p.price + '</span></div>' +
+            '<div style="font-size:0.85rem;color:#4A606A;">' + (p.spec || "") + '</div>' +
+          '</div>' +
+          '<div style="display:flex;gap:0.5rem;flex-wrap:wrap;">' +
+            '<button type="button" id="btnShuffleProduct" class="filter-pill" style="cursor:pointer;">🔀 Next Remedy</button>' +
+            '<a href="https://wa.me/' + waNum + '?text=' + waText + '" target="_blank" class="btn-secondary" style="background:#25D366;color:#FFFFFF;border-color:#25D366;padding:0.45rem 0.9rem;border-radius:999px;font-size:0.85rem;text-decoration:none;font-weight:600;">💬 WhatsApp</a>' +
+          '</div>';
+        var btn = document.getElementById("btnShuffleProduct");
+        if (btn) btn.addEventListener("click", renderRandomProductWidget);
+      }
+      renderRandomProductWidget();
+
+      // Wire AI Health Assistant Chat Widget
+      var chatToggle = document.getElementById("chatWidgetToggle");
+      var chatWin = document.getElementById("chatWindow");
+      var chatClose = document.getElementById("chatCloseBtn");
+      var chatInput = document.getElementById("chatInput");
+      var chatSend = document.getElementById("btnChatSend");
+      var chatMsgs = document.getElementById("chatMessages");
+      if (chatToggle && chatWin) {
+        chatToggle.addEventListener("click", function () {
+          chatWin.classList.toggle("open");
+          if (chatWin.classList.contains("open") && chatInput) chatInput.focus();
+        });
+      }
+      if (chatClose && chatWin) {
+        chatClose.addEventListener("click", function () {
+          chatWin.classList.remove("open");
+        });
+      }
+      async function sendChatMessage() {
+        if (!chatInput || !chatMsgs) return;
+        var text = chatInput.value.trim();
+        if (!text) return;
+        chatInput.value = "";
+        var uDiv = document.createElement("div");
+        uDiv.className = "chat-bubble user";
+        uDiv.textContent = text;
+        chatMsgs.appendChild(uDiv);
+        chatMsgs.scrollTop = chatMsgs.scrollHeight;
+
+        var reply = window.innerHealthAI ? await window.innerHealthAI.processMessage(text) : { text: "Please contact us on WhatsApp +27 78 577 1853." };
+        var bDiv = document.createElement("div");
+        bDiv.className = "chat-bubble bot";
+        var rawText = typeof reply === "string" ? reply : (reply.text || "");
+        bDiv.innerHTML = rawText.replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>");
+        chatMsgs.appendChild(bDiv);
+        chatMsgs.scrollTop = chatMsgs.scrollHeight;
+      }
+      if (chatSend) chatSend.addEventListener("click", sendChatMessage);
+      if (chatInput) {
+        chatInput.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") sendChatMessage();
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
